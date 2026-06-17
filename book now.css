@@ -1,0 +1,11 @@
+.btn.btn-login {
+  background-color: pink;     
+  color: #1a1a2e;             
+  font-weight: bold;
+  border: none;
+}
+
+.btn.btn-login:hover {
+  background-color: #d6066e;  
+  color: white;
+}

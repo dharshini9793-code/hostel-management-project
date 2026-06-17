@@ -1,0 +1,33 @@
+body {
+  background-color: #f0f0f0;  
+}
+
+.login-box {
+  background-color: #0d1b2a;  
+  width: 350px;
+}
+
+.btn.btn-login {
+  background-color: pink;     
+  color: #1a1a2e;             
+  font-weight: bold;
+  border: none;
+}
+
+.btn.btn-login:hover {
+  background-color: #d6066e;  
+  color: white;
+}
+focus-control:focus{
+    border-color: pink;
+    box-shadow: 0 0 0 0.25rem rgba(255, 192, 203, 0.25);
+}
+
+.signup-link {
+  color: pink;                
+  text-decoration: underline;
+}
+
+.signup-link:hover {
+  color: #ff8fab;
+}

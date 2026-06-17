@@ -1,0 +1,28 @@
+body {
+  background-color: #e9ecef; 
+}
+
+
+.signup-box {
+  background-color: #1a1a2e; 
+  width: 320px; 
+}
+
+.btn-create {
+  background-color: pink;    
+  color: #1a1a2e;    
+  font-weight: bold;      
+  border: none; 
+}
+
+
+.btn-create:hover {
+  background-color: #d6066e; 
+  color: white; 
+}
+
+
+form-control:focus {
+  border-color: pink; 
+  box-shadow: 0 0 0 0.25rem rgba(255, 192, 203, 0.25); 
+}
